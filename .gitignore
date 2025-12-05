@@ -1,0 +1,22 @@
+# Ignorar dependências do Node.js
+node_modules/
+
+# Ignorar logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignorar arquivos de build
+dist/
+build/
+
+# Ignorar vídeos dos testes (opcional)
+cypress/videos/
+
+# Ignorar arquivos temporários
+*.tmp
+*.temp
+
+# Ignorar configurações do IDE
+.vscode/
+.idea/
